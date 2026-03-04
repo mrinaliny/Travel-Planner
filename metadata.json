@@ -1,0 +1,7 @@
+{
+  "name": "Smart Travel Planner",
+  "description": "An end-to-end travel recommendation platform featuring AI-powered route planning, cost estimation, and budget summaries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
